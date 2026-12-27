@@ -28,5 +28,6 @@ Türkçe mühendislik ve ulaşım hikâyeleri. Yüz yok, çizimli anlatım, özg
 - Önce kontrol kareleri çizilir ve bakılır, sonra bir kez tam çizim yapılır.
 
 ## Yayın
+- Yükleme aracı günde 1 videoya izin veriyor, hak her gün 11.00 civarı yenilenir.
 - Videolar gizli yüklenir ve en az 24 saat sonrasına zamanlanır. Kanal sahibi o sürede durdurabilir.
 - Yalnızca dürüst büyüme: bot, sahte izlenme, toplu yorum, karşılıklı abonelik yok.
