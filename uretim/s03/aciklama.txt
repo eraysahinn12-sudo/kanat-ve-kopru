@@ -1,0 +1,21 @@
+BAŞLIK: Rögar Kapakları Neden Yuvarlak? Kare Olsa Düşerdi! #shorts
+DOSYA: videolar/s03-rogar-kapagi.mp4
+ETİKETLER: rögar kapağı, rögar kapağı neden yuvarlak, neden yuvarlak, geometri, Reuleaux üçgeni, sabit genişlik, mühendislik, ilginç bilgiler, bilim, Kanat ve Köprü
+
+AÇIKLAMA:
+Kare bir kapak çapraz tutulunca kendi deliğinden geçebilir, çünkü karenin köşegeni kenarından uzundur. Dairenin eni ise her yönde aynıdır: delikten biraz geniş yuvarlak bir kapak nasıl tutulursa tutulsun aşağı düşmez.
+
+Sürpriz: bunu yapan tek şekil daire değil. Reuleaux üçgeninin de eni her yönde aynıdır. Dairenin öne geçmesinin başka nedenleri de var: yuvarlanarak taşınır, yerine oturtmak için çevirmek gerekmez, üretmesi kolaydır.
+
+Ölçüler örnektir: 60 cm delik, 66 cm kapak. Kapak ağırlığı modele göre değişir; eski döküm kapaklar yaklaşık 45-135 kg, yeni tip sfero döküm kapaklar daha hafif olabilir. Kare ve dikdörtgen kapaklar da kullanılır; bunların bir kısmı menteşelidir. Tek bir resmi neden yoktur, düşmeme özelliği en çok anlatılan nedendir.
+
+Kaynaklar:
+Science News, Rolling with Reuleaux: https://www.sciencenews.org/article/rolling-reuleaux
+MathWorks, Cleve Moler: https://blogs.mathworks.com/cleve/2019/04/17/the-reuleaux-triangle-and-curves-of-constant-width/
+Live Science: https://www.livescience.com/32441-why-are-manhole-covers-round.html
+Mental Floss: https://www.mentalfloss.com/transportation/roads/why-are-manhole-covers-round
+Wikipedia, Manhole cover: https://en.wikipedia.org/wiki/Manhole_cover
+Wikipedia, Reuleaux triangle: https://en.wikipedia.org/wiki/Reuleaux_triangle
+PAM, 600 mm D400 kapak: https://www.pamline.com/products/manhole-cover-korum-600-safety-class-d400-round-frame-non-ventilated-0?page=1
+
+#shorts #mühendislik #geometri

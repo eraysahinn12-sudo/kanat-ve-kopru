@@ -6,8 +6,8 @@ Haftalık düzen: Short salı, perşembe, cuma 18.00 · Uzun video pazar 10.00
 |---|---|---|---|---|
 | V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak bekliyor |
 | S01 | Short | Trenlerin direksiyonu yok | 29 Aralık 2026 Salı 18.00 | yüklendi, zamanlandı (xMdF2unMBCI) |
-| S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | hazır: videolar/s02-kanattaki-yakit.mp4, 29 Aralık 11.00 sonrası yüklenecek |
-| S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | sırada |
+| S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yüklendi, zamanlandı (RJDW8nDmHf4) |
+| S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | hazır: videolar/s03-rogar-kapagi.mp4, 30 Aralık 11.00 sonrası yüklenecek |
 | S04 | Short | Köprüdeki bu boşluk hata değil (genleşme derzi) | 5 Ocak Salı 18.00 | sırada |
 | V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak Pazar 10.00 | sırada |
 | S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak Perşembe 18.00 | sırada |
@@ -21,6 +21,6 @@ Haftalık düzen: Short salı, perşembe, cuma 18.00 · Uzun video pazar 10.00
 | S12 | Short | Tünel açan dev makine nasıl ilerler? | 22 Ocak Cuma 18.00 | sırada |
 | V04 | Uzun | Panama Kanalı gemileri nasıl yukarı kaldırır? | 24 Ocak Pazar 10.00 | sırada |
 
-Üretim sırası: 29 Aralık S03 · 30 Aralık S04 · 31 Aralık ve 1 Ocak V02 (iki aşama) · 2 Ocak S05 · 3 Ocak S06
+Üretim sırası: 30 Aralık S04 · 31 Aralık ve 1 Ocak V02 (iki aşama) · 2 Ocak S05 · 3 Ocak S06
 
 Plan bitmeden en az 8 yeni konu eklenir. İzlenme verisi geldikçe en çok tutulan konu türüne ağırlık verilir.

@@ -10,3 +10,10 @@
 - S02 yapıldı (30 sn, 1080x1920, 11,8 MB, -13,7 LUFS, tepe -1,2 dB). Yarın 11.00 sonrası yüklenip 31 Aralık 18.00 için zamanlanacak. Başlık ve açıklama: uretim/s02/aciklama.txt
 - Yayında video yok, izlenme verisi henüz yok.
 - Kanal sahibi numarasının doğrulanmış olduğunu söyledi. V01 kapağı bunun üzerine tekrar denendi, YouTube aynı hatayla reddetti. Doğrulamanın "Kanat ve Köprü" kanalında olup olmadığı kontrol edilecek (Studio > Ayarlar > Kanal > Özellik uygunluğu > Orta düzey özellikler). Yarın yine denenecek.
+
+## 29 Aralık 2026
+- S02 gizli yüklendi, 31 Aralık 18.00'e zamanlandı: https://www.youtube.com/watch?v=RJDW8nDmHf4
+- V01 kapağı yeniden denendi, YouTube aynı hatayla reddetti (özel kapak izni yok). Yarın yine denenecek.
+- S03 yapıldı: rögar kapağı neden yuvarlak (32 sn, 1080x1920, 14,3 MB, -14,1 LUFS, tepe -2,0 dB). 30 Aralık 11.00 sonrası yüklenip 1 Ocak 18.00 için zamanlanacak. Başlık ve açıklama: uretim/s03/aciklama.txt
+- S01 bugün 18.00'de yayınlanacak. Şu an yayında video yok, abone 0; izlenme verisi yarından sonra gelir (S01'deki 2, V01'deki 1 izlenme gizliyken oldu).
+- Üretim notu: kapaklar gerçek 3B plaka olarak hesaplanıyor (scenes.js içindeki slab0/kapak/delik), başka videoda da kullanılabilir. Ses telefona göre dengelendi (bas az, orta-tiz çok).
