@@ -17,3 +17,4 @@
 - S03 yapıldı: rögar kapağı neden yuvarlak (32 sn, 1080x1920, 14,3 MB, -14,1 LUFS, tepe -2,0 dB). 30 Aralık 11.00 sonrası yüklenip 1 Ocak 18.00 için zamanlanacak. Başlık ve açıklama: uretim/s03/aciklama.txt
 - S01 bugün 18.00'de yayınlanacak. Şu an yayında video yok, abone 0; izlenme verisi yarından sonra gelir (S01'deki 2, V01'deki 1 izlenme gizliyken oldu).
 - Üretim notu: kapaklar gerçek 3B plaka olarak hesaplanıyor (scenes.js içindeki slab0/kapak/delik), başka videoda da kullanılabilir. Ses telefona göre dengelendi (bas az, orta-tiz çok).
+- S01 18.00'de yayınlandı. 20.23 itibarıyla 505 izlenme, 7 beğeni, 0 yorum; kanal 1 abone. İzlenme yüzdesi henüz gelmedi, 30-31 Aralık'ta bakılacak. Tek video olduğu için plan şimdilik değişmedi.

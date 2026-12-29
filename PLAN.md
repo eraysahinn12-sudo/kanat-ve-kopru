@@ -5,7 +5,7 @@ Haftalık düzen: Short salı, perşembe, cuma 18.00 · Uzun video pazar 10.00
 | Kod | Tür | Konu | Yayın | Durum |
 |---|---|---|---|---|
 | V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak bekliyor |
-| S01 | Short | Trenlerin direksiyonu yok | 29 Aralık 2026 Salı 18.00 | yüklendi, zamanlandı (xMdF2unMBCI) |
+| S01 | Short | Trenlerin direksiyonu yok | 29 Aralık 2026 Salı 18.00 | yayında (xMdF2unMBCI) |
 | S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yüklendi, zamanlandı (RJDW8nDmHf4) |
 | S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | hazır: videolar/s03-rogar-kapagi.mp4, 30 Aralık 11.00 sonrası yüklenecek |
 | S04 | Short | Köprüdeki bu boşluk hata değil (genleşme derzi) | 5 Ocak Salı 18.00 | sırada |
