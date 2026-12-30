@@ -1,0 +1,25 @@
+BAŞLIK: Köprünün Yolu Neden Kesik? O TAK TAK Sesinin Sırrı #shorts
+DOSYA: videolar/s04-kopru-boslugu.mp4
+ETİKETLER: köprü, köprü neden kesik, genleşme derzi, genleşme, tak tak sesi, 1915 Çanakkale Köprüsü, mühendislik, inşaat mühendisliği, ilginç bilgiler, bilim, Kanat ve Köprü
+
+AÇIKLAMA:
+Köprüden geçerken duyulan "tak tak" sesi çoğu zaman genleşme derzinden gelir: yolun bilerek kesildiği yer. İlk ses ön, ikincisi arka tekerlektir.
+
+Çelik ve beton ısınınca uzar. Sıcaklık 50 °C artarsa 1 kilometre çelik yaklaşık 60 santim uzar (hesap: 0,000012 x 1000 metre x 50). Boşluk bu uzamaya yer bırakır. Araçlar da iç içe geçen çelik dişlerin ya da yan yana kirişlerin üstünden geçer.
+
+8 Temmuz 2024'te New York'taki Third Avenue Köprüsü (döner köprü) açıldıktan sonra sıcaktan genleştiği için yerine oturamadı. İtfaiye suyla soğuttu, köprü aynı akşam yeniden açıldı.
+
+1915 Çanakkale Köprüsü'nün ana derzleri üreticisine göre 2,8 metreye kadar harekete izin verir ve köprü saniyeler içinde 1 metre hareket edebilir. Bu hareketin tek nedeni sıcaklık değildir.
+
+Çizimler basitleştirilmiştir, uzama ve kabarma sahneleri abartılıdır. Bazı kısa köprüler derzsiz de yapılır; onlarda hareketi köprünün uçları ve zemin karşılar.
+
+Kaynaklar:
+Practical Engineering, Why Do Bridges Move: https://practical.engineering/blog/2018/8/1/why-do-bridges-move
+OpenStax fizik (Golden Gate örneği): https://courses.lumenlearning.com/suny-physics/chapter/13-2-thermal-expansion-of-solids-and-liquids/
+WSDOT köprü el kitabı, derzler: https://www.wsdot.wa.gov/publications/manuals/fulltext/m23-50/chapter9.pdf
+MAURER, 1915 Çanakkale derzleri: https://www.maurer.eu/en/company/news/article/ein-katamaran-fuer-die-laengste-haengebruecke-der-welt/
+Structurae, bildiri özeti: https://structurae.net/en/literature/conference-paper/expansion-joints-of-the-1915canakkale-bridge
+amNewYork, Third Avenue Köprüsü: https://www.amny.com/nyc-transit/third-avenue-bridge-over-harlem-river-gets-stuck-after-steel-expands-in-oppressive-heat/
+The Autopian: https://theautopian.com/new-york-got-so-hot-that-a-swing-bridge-jammed-open
+
+#shorts #mühendislik #köprü
