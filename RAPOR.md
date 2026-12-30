@@ -28,3 +28,4 @@
 - Üretim notu: gerçek 3B çizim eklendi (uretim/three.min.js, MIT lisanslı, ücretsiz; page.html artık window.yukle varsa bekliyor). Kare başına yaklaşık 0,25 sn, tam film 3-4 dakika. Kamera kaydırması için U.bak'ın son değeri içeriği altyazının üstüne taşır.
 - Kanal sahibi onayladı: haftaya bir Short daha eklendi (cumartesi 18.00), S04 5 Ocak'tan 2 Ocak Cumartesi 18.00'e alındı. Konu, saat ve sıra kararı bize bırakıldı; hedef büyüme ve para kazanma. PLAN.md buna göre yenilendi.
 - Kapak için kanal sahibine m.youtube.com/verify adımları anlatıldı, "tamam" derse V01 kapağı yeniden denenecek.
+- Kanal sahibi S01 Etkileşim ekranını gönderdi: %55,8 izlemeye devam etti, %44,2 izlemeden geçti. S04'ün girişi buna göre hızlandırıldı (ilk olay 0,78 yerine 0,14. saniyede, üçüncü araba eklendi) ve yeniden çizildi: 30 sn, 20,6 MB, -13,8 LUFS, tepe -2,0 dB. S04 henüz yüklenmedi.

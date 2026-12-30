@@ -42,4 +42,9 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - Ortalamanın yarısında kalan konu türü plandan geriye atılır, girişi incelenir.
 - İlk işaret (30 Aralık): S01 tren videosu ilk 17 saatte 1.204 izlenme aldı. Tek video olduğu için sonuç sayılmaz; tren konusunu S06 ve S13 sınayacak.
 
+## Öğrenilenler
+- 30 Aralık, S01 (kanal sahibinin Studio ekranı, 14.46): izlemeye devam eden %55,8, izlemeden geçen %44,2. YouTube resmi bir eşik vermiyor; 5.400 Short'luk bir incelemede iyi videolar çoğunlukla %70-90 arasında, %60 altı nadiren tutmuş. Zayıf nokta giriş.
+- S01'in girişinde ilk 0,5 saniyede olay yok, tren küçük ve ekranda neredeyse sabit duruyor. Yeni kural (deneme): ilk 0,3 saniyede sesli ve görünür bir olay, büyük ve yakın nesne, ilk 2 saniyede boş an yok. İlk uygulama S04.
+- Bu oran bağlantıdan gelmiyor. Haftada bir kanal sahibinden Etkileşim ekranının görüntüsü istenebilir.
+
 Plan bitmeden en az 8 yeni konu eklenir.
