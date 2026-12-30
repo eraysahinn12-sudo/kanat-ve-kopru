@@ -22,7 +22,9 @@
 ## 30 Aralık 2026
 - S03 gizli yüklendi, 1 Ocak 18.00'e zamanlandı: https://www.youtube.com/watch?v=a1bDUzAeLfY
 - V01 kapağı yeniden denendi, YouTube aynı hatayla reddetti (özel kapak izni yok). Yarın yine denenecek.
-- S04 yapıldı: köprünün yolu neden kesik, genleşme derzi (30 sn, 1080x1920, 20,3 MB, -14,0 LUFS, tepe -1,1 dB). 31 Aralık 11.00 sonrası yüklenip 5 Ocak 18.00 için zamanlanacak. Başlık ve açıklama: uretim/s04/aciklama.txt
+- S04 yapıldı: köprünün yolu neden kesik, genleşme derzi (30 sn, 1080x1920, 20,3 MB, -14,0 LUFS, tepe -1,1 dB). 31 Aralık 11.00 sonrası yüklenip 2 Ocak 18.00 için zamanlanacak. Başlık ve açıklama: uretim/s04/aciklama.txt
 - Rakamlar (11.40): S01 1.204 izlenme, 9 beğeni, 0 yorum; kanal 1 abone. İzlenme yüzdesi YouTube'dan henüz gelmedi.
 - Plana 3 yeni konu eklendi (S13, S14, S15).
 - Üretim notu: gerçek 3B çizim eklendi (uretim/three.min.js, MIT lisanslı, ücretsiz; page.html artık window.yukle varsa bekliyor). Kare başına yaklaşık 0,25 sn, tam film 3-4 dakika. Kamera kaydırması için U.bak'ın son değeri içeriği altyazının üstüne taşır.
+- Kanal sahibi onayladı: haftaya bir Short daha eklendi (cumartesi 18.00), S04 5 Ocak'tan 2 Ocak Cumartesi 18.00'e alındı. Konu, saat ve sıra kararı bize bırakıldı; hedef büyüme ve para kazanma. PLAN.md buna göre yenilendi.
+- Kapak için kanal sahibine m.youtube.com/verify adımları anlatıldı, "tamam" derse V01 kapağı yeniden denenecek.
