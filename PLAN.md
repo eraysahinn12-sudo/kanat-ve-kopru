@@ -45,6 +45,8 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 ## Öğrenilenler
 - 30 Aralık, S01 (kanal sahibinin Studio ekranı, 14.46): izlemeye devam eden %55,8, izlemeden geçen %44,2. YouTube resmi bir eşik vermiyor; 5.400 Short'luk bir incelemede iyi videolar çoğunlukla %70-90 arasında, %60 altı nadiren tutmuş. Zayıf nokta giriş.
 - S01'in girişinde ilk 0,5 saniyede olay yok, tren küçük ve ekranda neredeyse sabit duruyor. Yeni kural (deneme): ilk 0,3 saniyede sesli ve görünür bir olay, büyük ve yakın nesne, ilk 2 saniyede boş an yok. İlk uygulama S04.
+- 30 Aralık 21.27, S01 izlenme eğrisi (Studio ekranından okundu): ortalama 17 sn (%54,9). 4. sn %111, 5. sn %103, 7. sn %81, 10. sn %65, 20. sn %33, 31. sn %15. En sert düşüş 4,7. saniyede, hareketli tren gidip durağan teknik çizim gelince başlıyor. Tren 23-26. saniyede geri gelince düşüş neredeyse duruyor (%28'den %26'ya). İzlenme ilk 5 saatte 1.200'e çıkıp durdu.
+- Kural (deneme): 4-10. saniye arası en güçlü olaylara ayrılır. Durağan kesit, "hayır, o değil" sahnesi ve teknik ayrıntı oraya konmaz. Konunun kahramanı (tren, araba, köprü) ekrandan uzun süre çıkmaz. Short süresi 20-27 sn.
 - Bu oran bağlantıdan gelmiyor. Haftada bir kanal sahibinden Etkileşim ekranının görüntüsü istenebilir.
 
 Plan bitmeden en az 8 yeni konu eklenir.
