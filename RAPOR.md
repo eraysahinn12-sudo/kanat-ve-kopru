@@ -36,7 +36,7 @@
 - S04 gizli yüklendi, 2 Ocak 18.00'e zamanlandı: https://www.youtube.com/watch?v=nJSlxwFI0_U
 - V01 kapağı yeniden denendi, YouTube aynı hatayla reddetti (özel kapak izni yok).
 - Rakamlar (11.45): S01 1.200 izlenme, 9 beğeni, 0 yorum; kanal 1 abone. S01'in yayın sonrası izlenme yüzdesi bağlantıya henüz gelmedi.
-- V02 yapıldı: Rüzgâr koca bir köprüyü nasıl yıktı, Tacoma 1940 (3 dk 15 sn, 1920x1080, 93,6 MB, -13,8 LUFS, tepe -3,0 dB). Kapağı da hazır. 1 Ocak 11.00 sonrası yüklenip 10 Ocak 10.00 için zamanlanacak. Başlık, açıklama, bölümler ve kaynaklar: uretim/v02/aciklama.txt
+- V02 yapıldı: Rüzgâr koca bir köprüyü nasıl yıktı, Tacoma 1940 (3 dk 15 sn, 1920x1080, 94,5 MB, -13,8 LUFS, tepe -2,9 dB). Kapağı da hazır. 1 Ocak 11.00 sonrası yüklenip 10 Ocak 10.00 için zamanlanacak. Başlık, açıklama, bölümler ve kaynaklar: uretim/v02/aciklama.txt
 - Bilgi seçimi: "köprü 190 km/saat rüzgâra göre tasarlanmıştı" bilgisi ikinci kaynakta bulunamadı, kullanılmadı. Çöküş nedeni kaynaklara uygun olarak rezonans değil çırpınma (flutter) diye anlatıldı.
 - Üretim notu: V02 çizim dili 1940'lar afişi (toon boya, derinlikten mürekkep çizgi, tram nokta). Motor uretim/v02/motor.js: bükülebilen köprü (kopru, supur, dilim), araba, insan, su sıçraması. Tam çizim yaklaşık 27 dakika. Tram nokta dosyayı büyütüyor: çizim sonrası iki geçişli kodlamayla (3.550 kbit) 100 MB altına indirildi. Müzik iki ölçü = 5 sn, köprünün gerçek salınım süresi. Gürültülü seslerde AAC 256k tepe yapıyor; 17 kHz alçak geçiren + 320k ile düzeldi.
 - Bu tarz başka videoda aynen tekrarlanmaz (özgünlük kuralı); motorun araçları kullanılabilir.
