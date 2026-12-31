@@ -8,7 +8,7 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yüklendi, zamanlandı (RJDW8nDmHf4) |
 | S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | yüklendi, zamanlandı (a1bDUzAeLfY) |
 | S04 | Short | Köprünün yolu neden kesik? (genleşme derzi) | 2 Ocak 2027 Cumartesi 18.00 | yüklendi, zamanlandı (nJSlxwFI0_U) |
-| V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak bekliyor |
+| V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak eklendi |
 | S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | sırada |
 | S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | sırada |
 | S06 | Short | Rayların altındaki taşlar neden var? | 8 Ocak 2027 Cuma 18.00 | sırada |

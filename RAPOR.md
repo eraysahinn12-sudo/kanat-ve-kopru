@@ -40,3 +40,4 @@
 - Bilgi seçimi: "köprü 190 km/saat rüzgâra göre tasarlanmıştı" bilgisi ikinci kaynakta bulunamadı, kullanılmadı. Çöküş nedeni kaynaklara uygun olarak rezonans değil çırpınma (flutter) diye anlatıldı.
 - Üretim notu: V02 çizim dili 1940'lar afişi (toon boya, derinlikten mürekkep çizgi, tram nokta). Motor uretim/v02/motor.js: bükülebilen köprü (kopru, supur, dilim), araba, insan, su sıçraması. Tam çizim yaklaşık 27 dakika. Tram nokta dosyayı büyütüyor: çizim sonrası iki geçişli kodlamayla (3.550 kbit) 100 MB altına indirildi. Müzik iki ölçü = 5 sn, köprünün gerçek salınım süresi. Gürültülü seslerde AAC 256k tepe yapıyor; 17 kHz alçak geçiren + 320k ile düzeldi.
 - Bu tarz başka videoda aynen tekrarlanmaz (özgünlük kuralı); motorun araçları kullanılabilir.
+- Kanal sahibinin isteğiyle V01 kapağı yeniden denendi ve bu kez YouTube kabul etti. Özel kapak izni açıldı: uzun videoların kapağı artık yüklemeden hemen sonra bağlantıdan eklenebilir, elle eklemeye gerek yok.
