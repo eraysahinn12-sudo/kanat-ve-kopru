@@ -1,0 +1,36 @@
+BAŞLIK: Rüzgâr Koca Bir Köprüyü Nasıl Yıktı? (Tacoma, 1940)
+DOSYA: videolar/v02-tacoma.mp4
+KAPAK: videolar/v02-tacoma-kapak.jpg
+YAYIN: 10 Ocak 2027 Pazar 10.00 (+03:00)
+ETİKETLER: Tacoma köprüsü, Tacoma Narrows, köprü neden yıkıldı, rüzgâr köprüyü yıktı, rezonans, flutter, çırpınma, asma köprü, mühendislik hataları, 1915 Çanakkale Köprüsü, inşaat mühendisliği, Kanat ve Köprü
+
+AÇIKLAMA:
+7 Kasım 1940'ta dünyanın en uzun üçüncü asma köprüsü, saatte 68 kilometrelik rüzgârda kâğıt gibi büküldü ve bir saat içinde yıkıldı. Oysa açılalı yalnızca dört ay olmuştu. Bu videoda köprünün neden bu kadar esnek olduğunu, rüzgârın onu nasıl büktüğünü ve bugünkü köprülerin bu dersten nasıl yararlandığını çizimlerle anlatıyoruz.
+
+0:00 Bu görüntü abartı değil
+0:15 Açılış ve Dörtnala Koşan Gertie
+0:42 Neden bu kadar esnekti?
+1:06 7 Kasım 1940 sabahı
+1:27 Köprünün yıkılışı
+1:46 Rezonans mıydı?
+2:00 Rüzgâr köprüyü nasıl büktü?
+2:30 Bugünkü köprüler neden bükülmüyor?
+2:53 Sonuç
+
+Notlar: 45 dereceye varan burulma, kenarlar arasındaki 8,5 metrelik fark ve 5 saniyelik salınım süresi kayıtlardaki değerlerdir. Köprünün oranları ve hava akışı basitleştirilmiştir, dalgalanma sahneleri abartılıdır. Cetvel benzetmesi yolun yüksekliğinin açıklığa oranından (yaklaşık 1/350) hesaplanmıştır. Çöküşün ana nedeni burulma çırpınması (torsional flutter) kabul edilir; girdapların payı üzerine çalışmalar sürüyor.
+
+Kaynaklar:
+WSDOT, çöküş günü: https://wsdot.wa.gov/tnbhistory/collapse.htm
+WSDOT, çöküşten alınan dersler: https://wsdot.wa.gov/tnbhistory/bridges-failure.htm
+WSDOT, 1940 köprüsünün ölçüleri: https://wsdot.wa.gov/tnbhistory/1940-bridge.htm
+WSDOT, yeni köprü ve rüzgâr ızgaraları: https://wsdot.wa.gov/tnbhistory/bridges-aftermath.htm
+American Physical Society: https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge
+STRUCTURE Magazine: https://www.structuremag.org/article/revisiting-the-galloping-gertie/
+Physics Today, 5 saniyelik salınım: https://aip.brightspotcdn.com/PTO.v68.i11.64_1.online.pdf
+Green ve Unruh, girdap modeli: https://arxiv.org/pdf/physics/0408101
+HistoryLink: https://historylink.org/file/5048
+ENR, 1915 Çanakkale tabliyesi: https://www.enr.com/articles/52535-worlds-longest-suspension-bridge-takes-shape-in-turkey
+TRT Haber, rüzgâr tüneli testi: https://www.trthaber.com/haber/turkiye/1915-canakkale-koprusu-tam-model-ruzgar-tuneli-testi-384126.html
+Daily Sabah, 300 km/saat testi: https://www.dailysabah.com/business/2018/09/12/canakkale-1915-bridge-passes-test-on-wind-resistance
+
+#köprü #mühendislik #tacoma

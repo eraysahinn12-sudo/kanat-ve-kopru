@@ -1,0 +1,3 @@
+(()=>{const U=kur({kub:{...FK,bant:['#B23A22','#CF5A2C','#E38A35','#EDB24A','#F4D184'],bulut:'#D97A3A',dagc:['#A85A3A','#7A4A3E','#4E3F3E']},sis:'#F0C978',su:'#2F6F70',kopuk:'#F0DDB0',gok:'#F6EBD0',gk:2.7,hk:1.8,gun:[-40,50,-25]});const K=kopru(U,{kulec:'#24545A',tabc:'#F0E2BA'});K.lamS=z=>z<40;K.kur(bur(0,1.0));const a=araba(U.s,'#E03A20');K.koy(a,-1.9,88,-1);a.rotation.y+=.5;a.scale.setScalar(2.1);U.dalga(1);U.bak([-4,5.5,-14],[5.2,2.2,125],20.5,0);U.esk=4;U.isik(0,0,110,120);ciz3(U);
+if(!KAGT)kagTx();c.globalCompositeOperation='multiply';c.globalAlpha=.5;c.drawImage(KAGT,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';
+baslik('BUNU',60,190,235,'#FFF9EA',1);baslik('RÜZGÂR',60,480,270,'#FFC23A',1);baslik('YAPTI!',60,760,235,'#FFF9EA',1);})()

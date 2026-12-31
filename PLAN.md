@@ -13,7 +13,7 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | sırada |
 | S06 | Short | Rayların altındaki taşlar neden var? | 8 Ocak 2027 Cuma 18.00 | sırada |
 | S07 | Short | Uçak tekeri inişte neden duman çıkarır? | 9 Ocak 2027 Cumartesi 18.00 | sırada |
-| V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | sırada |
+| V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | hazır: videolar/v02-tacoma.mp4, 1 Ocak 11.00 sonrası yüklenecek (kapak: videolar/v02-tacoma-kapak.jpg) |
 | S09 | Short | Uçakların çoğu neden beyaz? | 12 Ocak 2027 Salı 18.00 | sırada |
 | S10 | Short | Kule vinci kendini nasıl uzatır? | 14 Ocak 2027 Perşembe 18.00 | sırada |
 | S13 | Short | Trenler neden yanında kum taşır? | 15 Ocak 2027 Cuma 18.00 | sırada |
@@ -25,7 +25,9 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S16 | Short | Baraj duvarı neden kavisli? | 23 Ocak 2027 Cumartesi 18.00 | sırada |
 | V04 | Uzun | Panama Kanalı gemileri nasıl yukarı kaldırır? | 24 Ocak 2027 Pazar 10.00 | sırada |
 
-Üretim sırası: 31 Aralık ve 1 Ocak V02 (iki aşama) · 2 Ocak S08 · 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09 · 7 Ocak yedek · 8-9 Ocak V03
+Üretim sırası: 1 Ocak S08 · 2 Ocak S05 · 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02 31 Aralık'ta tek günde bitti)
+
+Beklenen yüklemeler: 1 Ocak V02 · 2 Ocak S08 · 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
 
 Yükleme sırası: günde 1 hak var ve yayından önce en az 24 saat gerekir. Pazar uzun videosu en geç perşembe, cumartesi Short'u en geç cuma yüklenir. O günün hakkı boşsa video üretildiği gün yüklenir.
 
@@ -48,5 +50,7 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - 30 Aralık 21.27, S01 izlenme eğrisi (Studio ekranından okundu): ortalama 17 sn (%54,9). 4. sn %111, 5. sn %103, 7. sn %81, 10. sn %65, 20. sn %33, 31. sn %15. En sert düşüş 4,7. saniyede, hareketli tren gidip durağan teknik çizim gelince başlıyor. Tren 23-26. saniyede geri gelince düşüş neredeyse duruyor (%28'den %26'ya). İzlenme ilk 5 saatte 1.200'e çıkıp durdu.
 - Kural (deneme): 4-10. saniye arası en güçlü olaylara ayrılır. Durağan kesit, "hayır, o değil" sahnesi ve teknik ayrıntı oraya konmaz. Konunun kahramanı (tren, araba, köprü) ekrandan uzun süre çıkmaz. Short süresi 20-27 sn.
 - Bu oran bağlantıdan gelmiyor. Haftada bir kanal sahibinden Etkileşim ekranının görüntüsü istenebilir.
+
+- 31 Aralık: S01 1.200 izlenmede durdu (yayından 42 saat sonra). Yayın sonrası izlenme yüzdesi ve abone artışı bağlantıdan hâlâ gelmiyor (son dolu gün 28 Aralık). S01 karşılaştırma için tek başına yetmiyor; S02 ve S03'ün ilk 48 saati 3 Ocak'ta karşılaştırılacak.
 
 Plan bitmeden en az 8 yeni konu eklenir.
