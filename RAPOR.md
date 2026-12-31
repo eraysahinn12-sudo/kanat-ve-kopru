@@ -31,3 +31,8 @@
 - Kanal sahibi S01 Etkileşim ekranını gönderdi: %55,8 izlemeye devam etti, %44,2 izlemeden geçti. S04'ün girişi buna göre hızlandırıldı (ilk olay 0,78 yerine 0,14. saniyede, üçüncü araba eklendi) ve yeniden çizildi: 30 sn, 20,6 MB, -13,8 LUFS, tepe -2,0 dB. S04 henüz yüklenmedi.
 - 15.03: kanal sahibi "telefon numaranız zaten doğrulanmış" ekranını gönderdi. Kapak hemen yeniden denendi, YouTube aynı hatayla reddetti. Ekrandaki profil "E" harfi: doğrulama büyük olasılıkla kişisel hesapta, "Kanat ve Köprü" kanalında değil (kesin değil). Kapak görseli kendisine gönderildi; YouTube Studio uygulamasından elle eklemesi istendi. Eklediyse yeniden denemeye gerek yok, önce sorulmalı.
 - 21.27: kanal sahibi S01 izlenme eğrisini gönderdi (ortalama %54,9; sert düşüş 5-10. saniyede, durağan teknik çizimde). S04 buna göre yeniden kuruldu: "Hata mı?" ve "1 metre" sahneleri çıkarıldı, yolun kabarması ve New York olayı öne alındı, süre 30'dan 25 sn'ye indi (18,0 MB, -13,9 LUFS, tepe -3,6 dB). S04 henüz yüklenmedi.
+
+## 31 Aralık 2026
+- S04 gizli yüklendi, 2 Ocak 18.00'e zamanlandı: https://www.youtube.com/watch?v=nJSlxwFI0_U
+- V01 kapağı yeniden denendi, YouTube aynı hatayla reddetti (özel kapak izni yok).
+- Rakamlar (11.45): S01 1.200 izlenme, 9 beğeni, 0 yorum; kanal 1 abone. S01'in yayın sonrası izlenme yüzdesi bağlantıya henüz gelmedi.
