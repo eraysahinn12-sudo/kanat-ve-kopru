@@ -52,3 +52,4 @@
 - Bu görünüm başka videoda aynen tekrarlanmaz (özgünlük kuralı).
 - 19.55: kanal sahibi S02 ve S03 Etkileşim ekranlarını gönderdi (izlemeye devam eden: S02 %57,7, S03 %45,3). S03 yayında: ilk 2 saatte 399 izlenme, 3 beğeni; kanal 1 abone.
 - S08'in girişi buna göre yeniden yapıldı ve film baştan çizildi (24 sn, 20,2 MB, -13,4 LUFS, tepe -1,8 dB). Yüklenmedi, yarın 11.00 sonrası yüklenecek. S04 zaten yüklü olduğu için değiştirilmedi; girişi daha hızlı, yarınki sonuç ilk sınama.
+- 20.16: S01 1.204, S02 1.107, S03 560 izlenme (S03 yayından 2 saat 16 dakika sonra; S01 2 saat 23 dakikada 505'ti). Kanal sahibi 1.200'de durmayı sordu, nedeni ve takip eşiği PLAN.md'ye yazıldı.

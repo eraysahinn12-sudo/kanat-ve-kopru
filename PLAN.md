@@ -59,5 +59,7 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - S03 açıkça geride. Girişlerin karşılaştırması: S03 en karanlık ve en gri açılış (parlaklık 115; S01 169, S02 200), kapak 1 saniyede yavaşça düşüyor, asıl olay ("GÜÜM") 2. saniyede. En iyi açılış S02: parlak, renkli, kareyi dolduran tek büyük nesne. Üç video var, kesin sonuç değil.
 - Kural (deneme): açılış karesi parlak ve renkli olur (asfalt ve gri zemin yok), kahraman kareyi doldurur, mümkünse yüz ya da canlı vardır, ilk olay ilk 0,3 saniyede biter, ikinci olay en geç 1,1. saniyede gelir. S05, S06 ve S07 bu kurala göre yapılacak (S06 raylar ve S07 pist konusu griye kayabilir, dikkat).
 - S08'in girişi bu yüzden yüklenmeden yeniden yapıldı: eski açılışta 2 saniye yalnızca halatlar vardı; yenisinde 6 kişi, kabin ve kopan halat ilk karede birlikte, ikinci sarsıntı 1,07. saniyede.
+- 1.000-1.200 izlenmede durma: YouTube ekibi (Todd Sherman, Rene Ritchie) bunu açıkladı. Short önce küçük bir deneme kitlesine gösterilir, tepki zayıfsa dağıtım genişlemez. Silip yeniden yüklemek önerilmez (spam sayılabilir), çok sayıda yüklemek de tek başına işe yaramaz. Kaynak: onlinemarketing.de (31 Ağustos 2026), techcrunch.com (25 Ağustos 2023).
+- Takip edilecek eşik: bir Short'un 1.200'ü geçmesi ve izlemeye devam edenin %60'ı aşması. Sırasıyla S04 (2 Ocak), S08 (5 Ocak) bakılacak. İkisi de geçemezse giriş türü değil konu türü değiştirilecek.
 
 Plan bitmeden en az 8 yeni konu eklenir.
