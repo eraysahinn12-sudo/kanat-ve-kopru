@@ -55,5 +55,9 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - 1 Ocak: S01'in yayın günü rakamları bağlantıya geldi (yaklaşık 3 gün gecikmeyle): 1.201 izlenme, bunların 652'si "engaged_views", ortalama izlenme %55, ortalama 20 sn, 1 yeni abone.
 - "engaged_views / views" = %54, Studio'daki "izlemeye devam eden" oranına (%55,8) çok yakın. Yani giriş başarısı artık bağlantıdan hesaplanabilir (yaklaşık değer), kanal sahibinden ekran görüntüsü istemeye gerek yok. Alanlar: date, video, views, engaged_views, average_view_percentage, average_view_duration, subscribers_gained.
 - S02 ilk 17 saatte 1.105 izlenme, 3 beğeni; S01 aynı sürede 1.204 izlenme, 9 beğeni almıştı. İki video da 1.100-1.200 civarında duruyor. Fark küçük, sonuç çıkarmak için erken. S02'nin oranları 2-3 Ocak'ta bakılacak, S01 ve S02 eski (yavaş) girişli, S04 ve S08 yeni (ilk 0,14 sn'de olay) girişli: asıl sınama bu karşılaştırma.
+- 1 Ocak 19.55 (kanal sahibinin Studio ekranları): izlemeye devam eden S01 %55,8 · S02 %57,7 (25 saat) · S03 %45,3 (yayından 114 dakika sonra, 204 aktif izlenme; oran hâlâ değişebilir).
+- S03 açıkça geride. Girişlerin karşılaştırması: S03 en karanlık ve en gri açılış (parlaklık 115; S01 169, S02 200), kapak 1 saniyede yavaşça düşüyor, asıl olay ("GÜÜM") 2. saniyede. En iyi açılış S02: parlak, renkli, kareyi dolduran tek büyük nesne. Üç video var, kesin sonuç değil.
+- Kural (deneme): açılış karesi parlak ve renkli olur (asfalt ve gri zemin yok), kahraman kareyi doldurur, mümkünse yüz ya da canlı vardır, ilk olay ilk 0,3 saniyede biter, ikinci olay en geç 1,1. saniyede gelir. S05, S06 ve S07 bu kurala göre yapılacak (S06 raylar ve S07 pist konusu griye kayabilir, dikkat).
+- S08'in girişi bu yüzden yüklenmeden yeniden yapıldı: eski açılışta 2 saniye yalnızca halatlar vardı; yenisinde 6 kişi, kabin ve kopan halat ilk karede birlikte, ikinci sarsıntı 1,07. saniyede.
 
 Plan bitmeden en az 8 yeni konu eklenir.

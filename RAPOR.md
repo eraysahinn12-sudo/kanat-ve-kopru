@@ -44,9 +44,11 @@
 
 ## 1 Ocak 2027
 - V02 gizli yüklendi, 10 Ocak 10.00'a zamanlandı, kapağı ilk denemede eklendi: https://www.youtube.com/watch?v=DdHl1O7p4aU
-- S08 yapıldı: asansör halatı koparsa ne olur (24 sn, 1080x1920, 20,0 MB, -13,6 LUFS, tepe -1,7 dB). 2 Ocak 11.00 sonrası yüklenip 5 Ocak 18.00 için zamanlanacak. Başlık, açıklama ve kaynaklar: uretim/s08/aciklama.txt
+- S08 yapıldı: asansör halatı koparsa ne olur (24 sn, 1080x1920). 2 Ocak 11.00 sonrası yüklenip 5 Ocak 18.00 için zamanlanacak. Başlık, açıklama ve kaynaklar: uretim/s08/aciklama.txt
 - Bilgi seçimi: Chicago 2018 haberleri "84 kat düştü" diyordu; inceleme raporuna göre kabin serbest düşmedi, 6 halat taşıdı. Video bunu "düşmedi" diye anlatır, "hepsi koparsa" bölümünün varsayım olduğu açıklamada yazar. 1945 Empire State olayı can kaybı içerdiği için kullanılmadı. Regülatörün %115 hızda devreye girdiği bilgisi tek kaynakta (Elevator World) görüldü, videoya konmadı.
 - Rakamlar (11.50): S01 1.201 izlenme, 9 beğeni; S02 1.105 izlenme, 3 beğeni; kanal 1 abone. S01'in ortalama izlenme yüzdesi ilk kez bağlantıdan geldi: %55.
 - S03 bugün 18.00'de, S04 yarın 18.00'de, V01 3 Ocak 10.00'da yayınlanacak.
 - Üretim notu: S08 çizim dili "pembe otel kesiti" (bebek evi). uretim/s08/scenes.js içinde yeniden kullanılabilir araçlar: kisi (yüzlü insan figürü), halat (kopunca kırbaç gibi kaçan halat), kabin, bina (sonsuz kat), kivil (kıvılcım). Yazı tipi Alfa Slab One (OFL, ücretsiz), dosyaları klasörde. Tam çizim 3 dakika. yap.py'nin ses ayarı 17 kHz alçak geçiren + 320k oldu, tepe taşması düzeldi.
 - Bu görünüm başka videoda aynen tekrarlanmaz (özgünlük kuralı).
+- 19.55: kanal sahibi S02 ve S03 Etkileşim ekranlarını gönderdi (izlemeye devam eden: S02 %57,7, S03 %45,3). S03 yayında: ilk 2 saatte 399 izlenme, 3 beğeni; kanal 1 abone.
+- S08'in girişi buna göre yeniden yapıldı ve film baştan çizildi (24 sn, 20,2 MB, -13,4 LUFS, tepe -1,8 dB). Yüklenmedi, yarın 11.00 sonrası yüklenecek. S04 zaten yüklü olduğu için değiştirilmedi; girişi daha hızlı, yarınki sonuç ilk sınama.

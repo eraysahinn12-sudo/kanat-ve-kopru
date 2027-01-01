@@ -70,7 +70,7 @@ YON=[0,1,-1,0,-1,1,1,-1,0,1,0]
 for i,t in enumerate(TT):
     if YON[i]:FX(t-.03,whoosh(.34,YON[i]<0),.40);FX(t+.27,lp(thud(),900),.45)
 # 1: halat kopar
-FX(.14,kop(38,1.1),1.25,-.05,'big');FX(.14,boom(.9,58),.6,0,'big');FX(.15,iron(50,.9),.35,.1,'big');FX(.24,whoosh(.4),.45,.4);FX(1.3,creak(.55,70,130),.55)
+FX(.14,kop(38,1.1),1.25,-.05,'big');FX(.14,boom(.9,58),.6,0,'big');FX(.15,iron(50,.9),.35,.1,'big');FX(.24,whoosh(.4),.45,.4);GR=b_(2.5);FX(.20,heey(.55),.42);FX(GR,iron(46,1.0),.75,0,'big');FX(GR,thud(),1.0,0,'big');FX(GR+.02,creak(.8,70,140),.85);FX(GR+.06,heey(.6),.40);FX(.95,whoosh(.25),.35)
 # 2: 6 kişi sayılır, ikinci sarsıntı
 t=TT[1];FX(t+.02,iron(47,.8),.45,0,'big');FX(t+.02,thud(),.8)
 for n in range(6):FX(t+.3+n*.11,pop(76+n*2),.34,(-.3,.3)[n%2])
@@ -109,7 +109,7 @@ for j,(q,n) in enumerate(((0,65),(.5,69),(1,72),(2,77))):
     for k in(0,4,7):FX(h+q*B,trp(n+k-(1 if k==4 and j in(1,) else 0),B*(.45 if j<2 else .9 if j<3 else 1.0)),.22,(-.3,0,.3)[k//4 if k<7 else 2])
 FX(h,heey(1.1),.62);FX(h+.1,alkis(1.5),.34);FX(h,whoosh(.5),.4)
 # 10-11: fren etiketi, kamera yükselir
-t=TT[9];FX(t+.28,iron(64,.6),.35,-.4);FX(t+.48,iron(67,.6),.35,.4);FX(t+.30,ding(86),.22);t=TT[10];FX(t+.1,whoosh(1.1),.35);FX(t+1.25,creak(.65,60,150),.50)
+t=TT[9];FX(t+.28,iron(64,.6),.35,-.4);FX(t+.48,iron(67,.6),.35,.4);FX(t+.30,ding(86),.22);t=TT[10];FX(t+.05,iron(62,.5),.35,.3);FX(t+.5,whoosh(1.2),.40);FX(t+1.25,creak(.65,60,150),.50)
 for i in range(4):FX(t+1.35+i*.14,click(2600+300*i),.35,R.random()-.5)
 for k,g in(('bas',.72),('gtr',1.5),('vib',1.5),('drm',.95),('big',.80),('fx',1.0)):m.b[k]*=g
 for k in m.b:
