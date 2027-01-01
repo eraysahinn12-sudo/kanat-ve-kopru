@@ -36,5 +36,5 @@ def main():
         J=[(s,w,h,cut[i],cut[i+1],f'/tmp/seg/{s}_{i}.mp4',crf) for i in range(k)]
         with mp.Pool(2) as P:P.map(parca,J,chunksize=1)
         open('/tmp/seg/l.txt','w').write(''.join(f"file '{j[5]}'\n" for j in J))
-        subprocess.check_call(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i','/tmp/seg/l.txt','-i',wav,'-map','0:v','-map','1:a','-c:v','copy','-af','aresample=192000,alimiter=limit=0.6:level=0:attack=1:release=60,aresample=48000','-c:a','aac','-b:a','256k','-movflags','+faststart','-shortest',out])
+        subprocess.check_call(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i','/tmp/seg/l.txt','-i',wav,'-map','0:v','-map','1:a','-c:v','copy','-af','lowpass=f=16500:p=2,lowpass=f=17000:p=2,aresample=192000,alimiter=limit=0.75:level=0:attack=1:release=50,aresample=48000','-c:a','aac','-b:a','320k','-movflags','+faststart','-shortest',out])
 if __name__=='__main__':main()

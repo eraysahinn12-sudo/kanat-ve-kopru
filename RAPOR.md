@@ -41,3 +41,12 @@
 - Üretim notu: V02 çizim dili 1940'lar afişi (toon boya, derinlikten mürekkep çizgi, tram nokta). Motor uretim/v02/motor.js: bükülebilen köprü (kopru, supur, dilim), araba, insan, su sıçraması. Tam çizim yaklaşık 27 dakika. Tram nokta dosyayı büyütüyor: çizim sonrası iki geçişli kodlamayla (3.550 kbit) 100 MB altına indirildi. Müzik iki ölçü = 5 sn, köprünün gerçek salınım süresi. Gürültülü seslerde AAC 256k tepe yapıyor; 17 kHz alçak geçiren + 320k ile düzeldi.
 - Bu tarz başka videoda aynen tekrarlanmaz (özgünlük kuralı); motorun araçları kullanılabilir.
 - Kanal sahibinin isteğiyle V01 kapağı yeniden denendi ve bu kez YouTube kabul etti. Özel kapak izni açıldı: uzun videoların kapağı artık yüklemeden hemen sonra bağlantıdan eklenebilir, elle eklemeye gerek yok.
+
+## 1 Ocak 2027
+- V02 gizli yüklendi, 10 Ocak 10.00'a zamanlandı, kapağı ilk denemede eklendi: https://www.youtube.com/watch?v=DdHl1O7p4aU
+- S08 yapıldı: asansör halatı koparsa ne olur (24 sn, 1080x1920, 20,0 MB, -13,6 LUFS, tepe -1,7 dB). 2 Ocak 11.00 sonrası yüklenip 5 Ocak 18.00 için zamanlanacak. Başlık, açıklama ve kaynaklar: uretim/s08/aciklama.txt
+- Bilgi seçimi: Chicago 2018 haberleri "84 kat düştü" diyordu; inceleme raporuna göre kabin serbest düşmedi, 6 halat taşıdı. Video bunu "düşmedi" diye anlatır, "hepsi koparsa" bölümünün varsayım olduğu açıklamada yazar. 1945 Empire State olayı can kaybı içerdiği için kullanılmadı. Regülatörün %115 hızda devreye girdiği bilgisi tek kaynakta (Elevator World) görüldü, videoya konmadı.
+- Rakamlar (11.50): S01 1.201 izlenme, 9 beğeni; S02 1.105 izlenme, 3 beğeni; kanal 1 abone. S01'in ortalama izlenme yüzdesi ilk kez bağlantıdan geldi: %55.
+- S03 bugün 18.00'de, S04 yarın 18.00'de, V01 3 Ocak 10.00'da yayınlanacak.
+- Üretim notu: S08 çizim dili "pembe otel kesiti" (bebek evi). uretim/s08/scenes.js içinde yeniden kullanılabilir araçlar: kisi (yüzlü insan figürü), halat (kopunca kırbaç gibi kaçan halat), kabin, bina (sonsuz kat), kivil (kıvılcım). Yazı tipi Alfa Slab One (OFL, ücretsiz), dosyaları klasörde. Tam çizim 3 dakika. yap.py'nin ses ayarı 17 kHz alçak geçiren + 320k oldu, tepe taşması düzeldi.
+- Bu görünüm başka videoda aynen tekrarlanmaz (özgünlük kuralı).

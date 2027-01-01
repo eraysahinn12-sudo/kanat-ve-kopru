@@ -5,15 +5,15 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | Kod | Tür | Konu | Yayın | Durum |
 |---|---|---|---|---|
 | S01 | Short | Trenlerin direksiyonu yok | 29 Aralık 2026 Salı 18.00 | yayında (xMdF2unMBCI) |
-| S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yüklendi, zamanlandı (RJDW8nDmHf4) |
+| S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yayında (RJDW8nDmHf4) |
 | S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | yüklendi, zamanlandı (a1bDUzAeLfY) |
 | S04 | Short | Köprünün yolu neden kesik? (genleşme derzi) | 2 Ocak 2027 Cumartesi 18.00 | yüklendi, zamanlandı (nJSlxwFI0_U) |
 | V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak eklendi |
-| S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | sırada |
+| S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | hazır: videolar/s08-asansor-halati.mp4, 2 Ocak 11.00 sonrası yüklenecek |
 | S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | sırada |
 | S06 | Short | Rayların altındaki taşlar neden var? | 8 Ocak 2027 Cuma 18.00 | sırada |
 | S07 | Short | Uçak tekeri inişte neden duman çıkarır? | 9 Ocak 2027 Cumartesi 18.00 | sırada |
-| V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | hazır: videolar/v02-tacoma.mp4, 1 Ocak 11.00 sonrası yüklenecek (kapak: videolar/v02-tacoma-kapak.jpg) |
+| V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (DdHl1O7p4aU), kapak eklendi |
 | S09 | Short | Uçakların çoğu neden beyaz? | 12 Ocak 2027 Salı 18.00 | sırada |
 | S10 | Short | Kule vinci kendini nasıl uzatır? | 14 Ocak 2027 Perşembe 18.00 | sırada |
 | S13 | Short | Trenler neden yanında kum taşır? | 15 Ocak 2027 Cuma 18.00 | sırada |
@@ -25,9 +25,9 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S16 | Short | Baraj duvarı neden kavisli? | 23 Ocak 2027 Cumartesi 18.00 | sırada |
 | V04 | Uzun | Panama Kanalı gemileri nasıl yukarı kaldırır? | 24 Ocak 2027 Pazar 10.00 | sırada |
 
-Üretim sırası: 1 Ocak S08 · 2 Ocak S05 · 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02 31 Aralık'ta tek günde bitti)
+Üretim sırası: 2 Ocak S05 · 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02 ve S08 birer günde bitti)
 
-Beklenen yüklemeler: 1 Ocak V02 · 2 Ocak S08 · 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
+Beklenen yüklemeler: 2 Ocak S08 · 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
 
 Yükleme sırası: günde 1 hak var ve yayından önce en az 24 saat gerekir. Pazar uzun videosu en geç perşembe, cumartesi Short'u en geç cuma yüklenir. O günün hakkı boşsa video üretildiği gün yüklenir.
 
@@ -52,5 +52,8 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - Bu oran bağlantıdan gelmiyor. Haftada bir kanal sahibinden Etkileşim ekranının görüntüsü istenebilir.
 
 - 31 Aralık: S01 1.200 izlenmede durdu (yayından 42 saat sonra). Yayın sonrası izlenme yüzdesi ve abone artışı bağlantıdan hâlâ gelmiyor (son dolu gün 28 Aralık). S01 karşılaştırma için tek başına yetmiyor; S02 ve S03'ün ilk 48 saati 3 Ocak'ta karşılaştırılacak.
+- 1 Ocak: S01'in yayın günü rakamları bağlantıya geldi (yaklaşık 3 gün gecikmeyle): 1.201 izlenme, bunların 652'si "engaged_views", ortalama izlenme %55, ortalama 20 sn, 1 yeni abone.
+- "engaged_views / views" = %54, Studio'daki "izlemeye devam eden" oranına (%55,8) çok yakın. Yani giriş başarısı artık bağlantıdan hesaplanabilir (yaklaşık değer), kanal sahibinden ekran görüntüsü istemeye gerek yok. Alanlar: date, video, views, engaged_views, average_view_percentage, average_view_duration, subscribers_gained.
+- S02 ilk 17 saatte 1.105 izlenme, 3 beğeni; S01 aynı sürede 1.204 izlenme, 9 beğeni almıştı. İki video da 1.100-1.200 civarında duruyor. Fark küçük, sonuç çıkarmak için erken. S02'nin oranları 2-3 Ocak'ta bakılacak, S01 ve S02 eski (yavaş) girişli, S04 ve S08 yeni (ilk 0,14 sn'de olay) girişli: asıl sınama bu karşılaştırma.
 
 Plan bitmeden en az 8 yeni konu eklenir.
