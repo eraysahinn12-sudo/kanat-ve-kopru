@@ -7,7 +7,8 @@ Türkçe mühendislik ve ulaşım hikâyeleri. Yüz yok, çizimli anlatım, özg
 - İlk 1-2 saniye: herkesin bildiğini sandığı bir şeyi bozan kısa iddia ("Bu tren viraja giriyor. Direksiyonu yok!").
 - 2-5 saniye: cevabı söylemeden soruyu büyüt. En yaygın yanlış cevabı göster ve çürüt.
 - Asıl cevap ortada başlar, son parça sona kalır.
-- Short: 20-35 sn, her 2-3 saniyede görüntü değişir, son cümle ilk cümleye bağlanır (döngü).
+- Short: 20-25 sn, her 2-3 saniyede görüntü değişir, son cümle ilk cümleye bağlanır (döngü). Neredeyse hareketsiz saniye en fazla 1-2.
+- Short'un 5-10. saniyeleri en güçlü olaydır (S01 izleyicisinin en çok kaybedildiği yer). Açıklama ve kesit bu aralıkta durmaz, olayın içinde anlatılır.
 - Uzun video: 3-6 dk, ilk 10 saniyede soru + sonucun ucu, her 30-40 saniyede yeni soru.
 - Selamlama, logo girişi, "abone ol" ile başlama yok.
 - Başlık vaadi videoda tutulur. Yanıltıcı başlık ya da kapak yok.
@@ -28,6 +29,7 @@ Türkçe mühendislik ve ulaşım hikâyeleri. Yüz yok, çizimli anlatım, özg
 - Önce kontrol kareleri çizilir ve bakılır, sonra bir kez tam çizim yapılır.
 
 ## Yayın
+- Yüklerken default_language tr girilir. Türkçe seslendirme varsa default_audio_language da tr girilir; konuşma yoksa boş bırakılır.
 - Yükleme aracı günde 1 videoya izin veriyor, hak her gün 11.00 civarı yenilenir.
 - Videolar gizli yüklenir ve en az 24 saat sonrasına zamanlanır. Kanal sahibi o sürede durdurabilir.
 - Yalnızca dürüst büyüme: bot, sahte izlenme, toplu yorum, karşılıklı abonelik yok.

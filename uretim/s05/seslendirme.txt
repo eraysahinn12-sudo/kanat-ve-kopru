@@ -1,0 +1,11 @@
+S05 seslendirme metni (deneme). Toplam 20,7 saniye. Ses gelirse cümleler sahnelere ayrı ayrı oturtulur, okurken süre tutmaya gerek yok.
+
+1 (0,0-2,3)   Minik çivi batıyor, dev gemi yüzüyor!
+2 (2,3-3,7)   İkisi de çelik. Neden?
+3 (3,7-6,3)   Dört yüz metrelik gemiyi ezip küp yapsak,
+4 (6,3-8,3)   yirmi metre kalır ve anında batar.
+5 (8,3-10,6)  Ama içini açarsan hava dolar.
+6 (10,6-13,2) Gemi suyu iter, su da gemiyi kaldırır.
+7 (13,2-15,5) İttiği su gemi kadar ağırsa, yüzer.
+8 (15,5-18,5) Bin dokuz yüz on dokuzda betondan bile gemi yaptılar!
+9 (18,5-20,7) Ama içi dolu, minicik bir çivi...

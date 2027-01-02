@@ -46,12 +46,26 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - Ortalamanın yarısında kalan konu türü plandan geriye atılır, girişi incelenir.
 - İlk işaret (30 Aralık): S01 tren videosu ilk 17 saatte 1.204 izlenme aldı. Tek video olduğu için sonuç sayılmaz; tren konusunu S06 ve S13 sınayacak.
 
+## Kapsamlı analiz (2 Ocak 2027, kanal sahibinin isteğiyle)
+Kaynak: bağlantıdaki S01 verisi (1.206 izlenme) ve video dosyalarının ölçümü. S02 ve S03 ayrıntıları 3-4 Ocak'ta gelecek; aşağıdakiler büyük ölçüde tek videoya dayanıyor.
+1. Yanlış kitle: ülkesi görünen 736 izlenmenin yalnızca 153'ü (%21) Türkiye. Almanya 192, Azerbaycan 79, Kazakistan 66, Bangladeş 41, Meksika 33. Arama kelimeleri de yabancı (поезд, mainan kereta api). Olası neden: videoda konuşma yok, YouTube dili anlayamıyor (çıkarım, YouTube bunu resmen söylemiyor). S01, S02, S03 ve V01'de başlık dili de girilmemişti; S04'ten beri tr giriliyor. Deney: S04'ün Türkiye payı S01 ile karşılaştırılacak (5 Ocak civarı).
+   Dikkat: Türkiye'de izlemeye devam oranı (%52) diğer ülkelerden (%55) yüksek değil. Yani dil tek sorun değil.
+2. Orta bölüm çöküyor: S01 benzer uzunluktaki videolarla karşılaştırılınca ilk saniyede ortalama (0,48), 9-13. saniyede en alt dörtte birde (0,25). İzleyenlerin %48 puanı 5-10. saniyeler arasında gitti (%113'ten %65'e).
+3. Durgunluk: neredeyse hareketsiz saniye S01 11/30, S02 14/29, S03 10/31; yeni videolarda S04 3/24, S08 0/23, S05 0/20.
+4. Takip nedeni yok: 3.637 izlenmeye 2 abone, 0 yorum, S01'de 0 paylaşım.
+5. Gelir Short'tan gelmez: Türkiye'de 1.000 Short izlenmesi yaklaşık 0,024 dolar (air.io, 2026), 1.000 uzun video izlenmesi yaklaşık 0,68 dolar (dynamoi.com, model tahmini). 10 milyon Short izlenmesi yaklaşık 240 dolar. Short keşif içindir, gelir uzun videodandır.
+Sonuç, sıraya göre: (a) Türkçe seslendirme, (b) seslendirmeyle uzun videoyu 6-8 dakikaya çıkarmak ve haftada 2'ye yükseltmek, Short'u 3'e indirmek, (c) Short'ta 5-10. saniye kuralı.
+Hesap: haftada 2 uzun video ve ortalama 3,5 dakika izlenmeyle 3.000 saat için video başına yaklaşık 500, 4.000 saat için 660 izlenme yeter (varsayım). Bugünkü düzende (haftada 1, 3 dakikalık, yarısı izlenen) yaklaşık 2.300 gerekir.
+Seslendirme ayrıca YouTube'un ücretsiz otomatik İngilizce dublajını açar (Türkçeden yalnızca İngilizceye, support.google.com/youtube/answer/15569972; konuşmasız videoda çalışmaz).
+Durum: kanal sahibinden ses bekleniyor. S05 deneme metni uretim/s05/seslendirme.txt. (b) ses gelmeden uygulanmaz. Ücretsiz yapay ses buradan indirilemedi (huggingface.co kapalı) ve lisansı ayrıca incelenmeli.
+Yeni ölçüler (her video, yayından 3-4 gün sonra): Türkiye payı, 5-10. saniye kaybı, göreli başarı (0,50 ortalama), abone / 1.000 izlenme.
+
 ## Öğrenilenler
 - 30 Aralık, S01 (kanal sahibinin Studio ekranı, 14.46): izlemeye devam eden %55,8, izlemeden geçen %44,2. YouTube resmi bir eşik vermiyor; 5.400 Short'luk bir incelemede iyi videolar çoğunlukla %70-90 arasında, %60 altı nadiren tutmuş. Zayıf nokta giriş.
 - S01'in girişinde ilk 0,5 saniyede olay yok, tren küçük ve ekranda neredeyse sabit duruyor. Yeni kural (deneme): ilk 0,3 saniyede sesli ve görünür bir olay, büyük ve yakın nesne, ilk 2 saniyede boş an yok. İlk uygulama S04.
 - 30 Aralık 21.27, S01 izlenme eğrisi (Studio ekranından okundu): ortalama 17 sn (%54,9). 4. sn %111, 5. sn %103, 7. sn %81, 10. sn %65, 20. sn %33, 31. sn %15. En sert düşüş 4,7. saniyede, hareketli tren gidip durağan teknik çizim gelince başlıyor. Tren 23-26. saniyede geri gelince düşüş neredeyse duruyor (%28'den %26'ya). İzlenme ilk 5 saatte 1.200'e çıkıp durdu.
 - Kural (deneme): 4-10. saniye arası en güçlü olaylara ayrılır. Durağan kesit, "hayır, o değil" sahnesi ve teknik ayrıntı oraya konmaz. Konunun kahramanı (tren, araba, köprü) ekrandan uzun süre çıkmaz. Short süresi 20-27 sn.
-- Bu oran bağlantıdan gelmiyor. Haftada bir kanal sahibinden Etkileşim ekranının görüntüsü istenebilir.
+- Düzeltme (2 Ocak): izlenme eğrisi bağlantıdan geliyor, yaklaşık 3 gün gecikmeyle. get_data alanları: elapsed_video_time_ratio, audience_watch_ratio, relative_retention_performance; filtre tek video olmalı (["video","eq",ID]) ve tarih aralığı verisi dolu günleri kapsamalı (boş gün katılırsa boş dönüyor). Ekran görüntüsü istemeye gerek yok.
 
 - 31 Aralık: S01 1.200 izlenmede durdu (yayından 42 saat sonra). Yayın sonrası izlenme yüzdesi ve abone artışı bağlantıdan hâlâ gelmiyor (son dolu gün 28 Aralık). S01 karşılaştırma için tek başına yetmiyor; S02 ve S03'ün ilk 48 saati 3 Ocak'ta karşılaştırılacak.
 - 1 Ocak: S01'in yayın günü rakamları bağlantıya geldi (yaklaşık 3 gün gecikmeyle): 1.201 izlenme, bunların 652'si "engaged_views", ortalama izlenme %55, ortalama 20 sn, 1 yeni abone.
