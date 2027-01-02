@@ -53,3 +53,13 @@
 - 19.55: kanal sahibi S02 ve S03 Etkileşim ekranlarını gönderdi (izlemeye devam eden: S02 %57,7, S03 %45,3). S03 yayında: ilk 2 saatte 399 izlenme, 3 beğeni; kanal 1 abone.
 - S08'in girişi buna göre yeniden yapıldı ve film baştan çizildi (24 sn, 20,2 MB, -13,4 LUFS, tepe -1,8 dB). Yüklenmedi, yarın 11.00 sonrası yüklenecek. S04 zaten yüklü olduğu için değiştirilmedi; girişi daha hızlı, yarınki sonuç ilk sınama.
 - 20.16: S01 1.204, S02 1.107, S03 560 izlenme (S03 yayından 2 saat 16 dakika sonra; S01 2 saat 23 dakikada 505'ti). Kanal sahibi 1.200'de durmayı sordu, nedeni ve takip eşiği PLAN.md'ye yazıldı.
+
+## 2 Ocak 2027
+- S08 gizli yüklendi, 5 Ocak 18.00'e zamanlandı: https://www.youtube.com/watch?v=6SQ__1OCWQA
+- V01 ve V02 kapakları zaten ekli, yeni kapak işi yok.
+- S05 yapıldı: çelik gemi neden batmıyor (20,7 sn, 1080x1920, 17,5 MB, -14,1 LUFS, tepe -1,8 dB). 3 Ocak 11.00 sonrası yüklenip 7 Ocak 18.00 için zamanlanacak. Başlık, açıklama ve kaynaklar: uretim/s05/aciklama.txt
+- Bilgi seçimi: "400 metrelik geminin çeliği 20 metrelik küp eder" bizim hesabımız. 55.000 ton (Steel Times) 19,1 m, Ever Given'ın boş ağırlığı (265.876 - 199.629 = 66.247 ton) 20,4 m veriyor; videoda "yaklaşık hesap" yazıyor. Gerçek kazalar kullanılmadı.
+- Rakamlar (11.40): S01 1.207 izlenme, 9 beğeni; S02 1.240 izlenme, 4 beğeni; S03 1.187 izlenme, 4 beğeni; yorum yok; kanal 2 abone.
+- S04 bugün 18.00'de, V01 yarın 10.00'da yayınlanacak.
+- Üretim notu: S05 çizim dili "parlak oyuncak ve su kesiti" (limon sarısı gök, lacivert su). uretim/s05/scenes.js içinde yeniden kullanılabilir araçlar: balon (yüzlü, şişen balon balığı), gemi (boylamasına tam gövde), ez (bir modeli buruşturma), kur içindeki su (dalgalı yüzey, su altında kendiliğinden mavileşen malzeme), sicra (damla sıçraması), harf (yüzen harfler). Yazı tipi Titan One (OFL), İ harfi kodla çiziliyor. Tam çizim 3 dakika. Ses sınırlayıcı 0,70 ile tepe payı bırakıldı.
+- Bu görünüm başka videoda aynen tekrarlanmaz (özgünlük kuralı).

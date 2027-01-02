@@ -6,11 +6,11 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 |---|---|---|---|---|
 | S01 | Short | Trenlerin direksiyonu yok | 29 Aralık 2026 Salı 18.00 | yayında (xMdF2unMBCI) |
 | S02 | Short | Uçak yakıtı nerede durur? (kanadın içinde) | 31 Aralık 2026 Perşembe 18.00 | yayında (RJDW8nDmHf4) |
-| S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | yüklendi, zamanlandı (a1bDUzAeLfY) |
+| S03 | Short | Rögar kapağı neden yuvarlak? | 1 Ocak 2027 Cuma 18.00 | yayında (a1bDUzAeLfY) |
 | S04 | Short | Köprünün yolu neden kesik? (genleşme derzi) | 2 Ocak 2027 Cumartesi 18.00 | yüklendi, zamanlandı (nJSlxwFI0_U) |
 | V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak eklendi |
-| S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | hazır: videolar/s08-asansor-halati.mp4, 2 Ocak 11.00 sonrası yüklenecek |
-| S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | sırada |
+| S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | yüklendi, zamanlandı (6SQ__1OCWQA) |
+| S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | hazır: videolar/s05-celik-gemi.mp4, 3 Ocak 11.00 sonrası yüklenecek |
 | S06 | Short | Rayların altındaki taşlar neden var? | 8 Ocak 2027 Cuma 18.00 | sırada |
 | S07 | Short | Uçak tekeri inişte neden duman çıkarır? | 9 Ocak 2027 Cumartesi 18.00 | sırada |
 | V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (DdHl1O7p4aU), kapak eklendi |
@@ -25,9 +25,9 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S16 | Short | Baraj duvarı neden kavisli? | 23 Ocak 2027 Cumartesi 18.00 | sırada |
 | V04 | Uzun | Panama Kanalı gemileri nasıl yukarı kaldırır? | 24 Ocak 2027 Pazar 10.00 | sırada |
 
-Üretim sırası: 2 Ocak S05 · 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02 ve S08 birer günde bitti)
+Üretim sırası: 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02, S08 ve S05 birer günde bitti)
 
-Beklenen yüklemeler: 2 Ocak S08 · 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
+Beklenen yüklemeler: 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
 
 Yükleme sırası: günde 1 hak var ve yayından önce en az 24 saat gerekir. Pazar uzun videosu en geç perşembe, cumartesi Short'u en geç cuma yüklenir. O günün hakkı boşsa video üretildiği gün yüklenir.
 
@@ -61,5 +61,8 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - S08'in girişi bu yüzden yüklenmeden yeniden yapıldı: eski açılışta 2 saniye yalnızca halatlar vardı; yenisinde 6 kişi, kabin ve kopan halat ilk karede birlikte, ikinci sarsıntı 1,07. saniyede.
 - 1.000-1.200 izlenmede durma: YouTube ekibi (Todd Sherman, Rene Ritchie) bunu açıkladı. Short önce küçük bir deneme kitlesine gösterilir, tepki zayıfsa dağıtım genişlemez. Silip yeniden yüklemek önerilmez (spam sayılabilir), çok sayıda yüklemek de tek başına işe yaramaz. Kaynak: onlinemarketing.de (31 Ağustos 2026), techcrunch.com (25 Ağustos 2023).
 - Takip edilecek eşik: bir Short'un 1.200'ü geçmesi ve izlemeye devam edenin %60'ı aşması. Sırasıyla S04 (2 Ocak), S08 (5 Ocak) bakılacak. İkisi de geçemezse giriş türü değil konu türü değiştirilecek.
+- 2 Ocak 11.40: S01 1.207, S02 1.240 (42 saat), S03 1.187 (18 saat) izlenme. S03'ün izlemeye devam oranı ilk ölçümde düşüktü (%45) ama ilk 18 saatlik izlenmesi S01 ve S02 ile aynı düzeyde. Üç video da 1.200 civarında: ilk sayıyı YouTube'un deneme kitlesi belirliyor gibi, giriş farkı sayıya yansımıyor (üç video, kesin değil). Asıl ölçü 1.200'ün geçilip geçilmediği.
+- S02'nin yayın günü oranları bağlantıya henüz gelmedi (son dolu gün 30 Aralık). 3-4 Ocak'ta S02 ve S03 birlikte bakılacak.
+- S05 yeni giriş kuralına göre yapıldı: parlak ve renkli ilk kare, kareyi dolduran yüzlü bir kahraman (balon balığı), olaylar 0,14 / 0,50 / 1,0 / 1,7. saniyede, en güçlü sahne (geminin ezilmesi) 4-6. saniyede, son cümle ilk cümleye bağlanıyor. S08 ile birlikte yeni giriş türünün asıl sınaması.
 
 Plan bitmeden en az 8 yeni konu eklenir.
