@@ -10,7 +10,7 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 | S04 | Short | Köprünün yolu neden kesik? (genleşme derzi) | 2 Ocak 2027 Cumartesi 18.00 | yüklendi, zamanlandı (nJSlxwFI0_U) |
 | V01 | Uzun | Uçak camındaki küçük delik | 3 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (NC-0cbi0YFY), kapak eklendi |
 | S08 | Short | Asansör halatı koparsa ne olur? | 5 Ocak 2027 Salı 18.00 | yüklendi, zamanlandı (6SQ__1OCWQA) |
-| S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | hazır: videolar/s05-celik-gemi.mp4, 3 Ocak 11.00 sonrası yüklenecek |
+| S05 | Short | Çelik gemi neden batmıyor? | 7 Ocak 2027 Perşembe 18.00 | hazır: videolar/s05-celik-gemi.mp4, ses bekleniyor; 5 Ocak'ta yüklenecek (3 Ocak'ta yükleme) |
 | S06 | Short | Rayların altındaki taşlar neden var? | 8 Ocak 2027 Cuma 18.00 | sırada |
 | S07 | Short | Uçak tekeri inişte neden duman çıkarır? | 9 Ocak 2027 Cumartesi 18.00 | sırada |
 | V02 | Uzun | Rüzgâr koca bir köprüyü nasıl yıktı? (Tacoma, 1940) | 10 Ocak 2027 Pazar 10.00 | yüklendi, zamanlandı (DdHl1O7p4aU), kapak eklendi |
@@ -27,7 +27,8 @@ Haftalık düzen (30 Aralık'ta kanal sahibinin onayıyla artırıldı): Short s
 
 Üretim sırası: 3 Ocak S06 · 4 Ocak S07 · 5 Ocak S09 · 6 Ocak S10 · 7 Ocak S13 · 8-9 Ocak V03 (V02, S08 ve S05 birer günde bitti)
 
-Beklenen yüklemeler: 3 Ocak S05 · 4 Ocak S06 · 5 Ocak S07 · 6 Ocak S09
+Beklenen yüklemeler: 3 Ocak S06 (üretildiği gün) · 4 Ocak S07 (üretildiği gün) · 5 Ocak S05 · 6 Ocak S09
+S05 için not: kanal sahibi sesi müsait olunca gönderecek. Ses depoda uretim/s05/ses/ klasörüne konur ve film sesli yeniden hazırlanır. 5 Ocak 11.00'e kadar gelmezse S05 sessiz yüklenir, daha fazla bekletilmez. S06 ya da S07 o gün yetişmezse o günün hakkı boş kalmasın diye S05 sessiz yüklenir.
 
 Yükleme sırası: günde 1 hak var ve yayından önce en az 24 saat gerekir. Pazar uzun videosu en geç perşembe, cumartesi Short'u en geç cuma yüklenir. O günün hakkı boşsa video üretildiği gün yüklenir.
 
