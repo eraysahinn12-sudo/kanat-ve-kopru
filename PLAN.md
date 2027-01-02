@@ -64,5 +64,8 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - 2 Ocak 11.40: S01 1.207, S02 1.240 (42 saat), S03 1.187 (18 saat) izlenme. S03'ün izlemeye devam oranı ilk ölçümde düşüktü (%45) ama ilk 18 saatlik izlenmesi S01 ve S02 ile aynı düzeyde. Üç video da 1.200 civarında: ilk sayıyı YouTube'un deneme kitlesi belirliyor gibi, giriş farkı sayıya yansımıyor (üç video, kesin değil). Asıl ölçü 1.200'ün geçilip geçilmediği.
 - S02'nin yayın günü oranları bağlantıya henüz gelmedi (son dolu gün 30 Aralık). 3-4 Ocak'ta S02 ve S03 birlikte bakılacak.
 - S05 yeni giriş kuralına göre yapıldı: parlak ve renkli ilk kare, kareyi dolduran yüzlü bir kahraman (balon balığı), olaylar 0,14 / 0,50 / 1,0 / 1,7. saniyede, en güçlü sahne (geminin ezilmesi) 4-6. saniyede, son cümle ilk cümleye bağlanıyor. S08 ile birlikte yeni giriş türünün asıl sınaması.
+- 2 Ocak 17.03 (kanal sahibinin Studio ekranı, yayından 23 saat sonra): S03 izlemeye devam eden %51,9, izlemeden geçen %48,1. İlk 2 saatteki %45,3'ten yükseldi, izlenme 1.187'de duruyor. Aynı yaşta karşılaştırma (21-25 saat): S02 %57,7 · S01 %55,8 · S03 %51,9. S03 hâlâ sonuncu ama fark ilk ölçümdekinden küçük; 1 Ocak'taki "açıkça geride" notu bu kadar kesin değildi.
+- Kural: izlemeye devam oranına yayından en az 20 saat sonra bakılır, ilk saatlerdeki orana göre karar verilmez. Üç video da %60 eşiğinin altında, yeni giriş kuralları (S05, S08) aynen kalır.
+- S03'ün izlenme eğrisi Studio'da henüz yok (YouTube 2 gün sürebilir diyor). S04 için aynı ekran 3 Ocak akşamı karşılaştırılabilir.
 
 Plan bitmeden en az 8 yeni konu eklenir.

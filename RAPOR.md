@@ -63,3 +63,4 @@
 - S04 bugün 18.00'de, V01 yarın 10.00'da yayınlanacak.
 - Üretim notu: S05 çizim dili "parlak oyuncak ve su kesiti" (limon sarısı gök, lacivert su). uretim/s05/scenes.js içinde yeniden kullanılabilir araçlar: balon (yüzlü, şişen balon balığı), gemi (boylamasına tam gövde), ez (bir modeli buruşturma), kur içindeki su (dalgalı yüzey, su altında kendiliğinden mavileşen malzeme), sicra (damla sıçraması), harf (yüzen harfler). Yazı tipi Titan One (OFL), İ harfi kodla çiziliyor. Tam çizim 3 dakika. Ses sınırlayıcı 0,70 ile tepe payı bırakıldı.
 - Bu görünüm başka videoda aynen tekrarlanmaz (özgünlük kuralı).
+- 17.03: kanal sahibi S03 Etkileşim ekranını gönderdi: yayından 23 saat sonra %51,9 izlemeye devam etti (ilk 2 saatte %45,3'tü). İzlenme 1.187, 4 beğeni. Karşılaştırma ve yeni ölçüm kuralı PLAN.md'ye yazıldı.
