@@ -36,6 +36,8 @@ Konu, saat ve sıra kararı bizde. Kurallar ve sınırlar aynı kalır (KURALLAR
 - 1. basamak: 500 abone + son 90 günde 3 herkese açık video + (12 ayda 3.000 saat ya da 90 günde 3 milyon Short izlenmesi). Üyelik ve Super Thanks gibi özellikler açılır.
 - 2. basamak (reklam geliri): 1.000 abone + (12 ayda 4.000 saat ya da 90 günde 10 milyon Short izlenmesi).
 - Kaynak: support.google.com/youtube/answer/72851 ve /13429240 (Türkiye listede). Saatler uzun videolardan, abone ve keşif Short'lardan gelir.
+- Short eşiğinde yalnızca "engaged" (izlemeye devam edilen) izlenmeler sayılır (support.google.com/youtube/answer/13429240). Bugünkü 1.200 izlenme yaklaşık 650 sayılır.
+- Hesap (2 Ocak 2027): haftada 4 Short ile 90 günde 51 Short eder; 3 milyon için Short başına yaklaşık 59.000 sayılan izlenme gerekir. 3.000 saat için ise haftada 1 uzun video ve ortalama 2 dakika izlenmeyle video başına yaklaşık 1.700 izlenme gerekir (varsayım, uzun video verisi henüz yok). Saat yolu daha yakın görünüyor; V01 ve V02 sonuçlarından sonra uzun videoya ağırlık değerlendirilecek.
 - YouTube seri üretim ve birbirinin kopyası videoları para kazanmaya kabul etmiyor (support.google.com/youtube/answer/1311392). Bu yüzden sayı uğruna kalite ve özgünlük düşürülmez.
 
 ## Ne tutarsa ona ağırlık
